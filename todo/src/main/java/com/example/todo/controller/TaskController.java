@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController // Tells Spring this class handles REST API endpoints
-@CrossOrigin(origins = "http://localhost:5173/") // 👈 Add this line
+@CrossOrigin(origins = {"http://localhost:5173", "http://127.0.0.1:5173"})
 @RequestMapping("/api/tasks") // Base URL route for all methods in this file
 public class TaskController {
     private final TaskRepository repository;

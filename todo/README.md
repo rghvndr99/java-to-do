@@ -51,6 +51,20 @@ If everything starts correctly, the API should be available at:
 http://localhost:8081/api/tasks
 ```
 
+## Run With Docker
+
+From the root of the repository:
+
+```bash
+docker compose up --build
+```
+
+Compose starts MongoDB, this backend, and the React frontend together. The backend still listens on:
+
+```text
+http://localhost:8081/api/tasks
+```
+
 ## API Endpoints
 
 ### Get all tasks
@@ -109,4 +123,4 @@ On Windows PowerShell:
 
 ## Notes
 
-The frontend is allowed through CORS from `http://localhost:5173/`, which is Vite's default dev URL. If the frontend runs on a different port, update the `@CrossOrigin` value in `TaskController`.
+The frontend is allowed through CORS from `http://localhost:5173`, which is Vite's default dev URL. If the frontend runs on a different port, update the `@CrossOrigin` value in `TaskController`.

@@ -44,6 +44,22 @@ http://localhost:5173
 
 If that port is already busy, Vite may choose another port. In that case, the backend CORS setting may also need to be updated.
 
+## Run With Docker
+
+From the root of the repository:
+
+```bash
+docker compose up --build
+```
+
+The frontend is served at:
+
+```text
+http://localhost:5173
+```
+
+The Docker setup also starts MongoDB and the Spring Boot backend, so this is the easiest way to run the whole project.
+
 ## Available Scripts
 
 ### Start development server
